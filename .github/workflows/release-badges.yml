@@ -9,8 +9,6 @@ on:
     paths:
       - .github/workflows/release-badges.yml
       - .github/scripts/release-badges*.mjs
-  schedule:
-    - cron: '23 6 * * *'
   workflow_dispatch:
 
 permissions:
