@@ -1,5 +1,7 @@
 # GoForj Atlas
 
+**Atlas has moved to [goforj/goforj](https://github.com/goforj/goforj/tree/main/internal/atlas) and ships with the GoForj CLI.** File [Atlas issues](https://github.com/goforj/goforj/issues) and submit changes there. This repository is archived for historical reference.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/goforj/atlas/main/docs/assets/banner.png" alt="Atlas guides AI coding agents through GoForj scaffolding and App wiring, version-aware docs search, and read-only runtime inspection.">
 </p>
